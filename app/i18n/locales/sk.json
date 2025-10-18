@@ -1,0 +1,258 @@
+{
+    "dateSelector": {
+        "days": {
+            "sun": "Ne",
+            "mon": "Po",
+            "tue": "Ut",
+            "wed": "St",
+            "thu": "Št",
+            "fri": "Pi",
+            "sat": "So"
+        }
+    },
+    "customPicker": {
+        "defaultPlaceholder": "Vyberte možnosť",
+        "defaultModalTitle": "Vyberte možnosť",
+        "done": "Hotovo"
+    },
+    "profile": {
+        "greeting": {
+            "morning": "Dobré ráno",
+            "afternoon": "Dobrý deň",
+            "evening": "Dobrý večer",
+            "night": "Dobrú noc"
+        },
+        "todaysTraining": "Dnešný tréning",
+        "ballHandling": "Základy ovládania lopty",
+        "editProfile": "Upraviť profil",
+        "drillsCompleted": "Dokončené cvičenia",
+        "achievementCompleted": "Dokončené úspechy",
+        "sections": {
+            "account": "Účet",
+            "training": "Tréning",
+            "support": "Podpora"
+        },
+        "accountMenu": {
+            "personalInfo": "Osobné informácie",
+            "emailPreferences": "E-mailové nastavenia",
+            "privacySecurity": "Súkromie a bezpečnosť",
+            "subscription": "Predplatné"
+        },
+        "trainingMenu": {
+            "trainingSchedules": "Tréningové plány",
+            "emailPreferences": "E-mailové nastavenia"
+        },
+        "supportMenu": {
+            "helpCenter": "Centrum pomoci",
+            "appSettings": "Nastavenia aplikácie"
+        },
+        "signOut": "Odhlásiť sa"
+    },
+    "home": {
+        "welcome": "Vitajte,",
+        "userName": "Ján",
+        "readyToTrain": "Pripravený trénovať, Ján?",
+        "makeItCount": "Poďme z dnešného dňa vyťažiť maximum a zlepšiť tvoju hru",
+        "stats": {
+            "dayStreak": "Denná séria",
+            "completed": "Dokončené",
+            "today": "Dnes",
+            "min": "min"
+        },
+        "quickAction": {
+            "title": "Rýchla akcia",
+            "todaysTraining": "Dnešný tréning",
+            "ballHandlingDrills": "Cvičenia na ovládanie lopty",
+            "browseDrills": "Prehľadávať cvičenia",
+            "exercises": "500+ cvičení",
+            "myPrograms": "Moje programy",
+            "structuredPlans": "Štruktúrované plány"
+        },
+        "recentActivity": {
+            "title": "Nedávna aktivita",
+            "viewAll": "Zobraziť všetko",
+            "completedBallHandling": "Dokončené ovládanie lopty",
+            "xpEarned": "+50 XP",
+            "newPersonalBest": "Nový osobný rekord",
+            "achievement": "Úspech",
+            "dayStreakAchieved": "Dosiahnutá 5-dňová séria",
+            "milestone": "Míľnik"
+        },
+        "weeklyProgress": {
+            "title": "Týždenný pokrok",
+            "trainingSessions": "Tréningové sedenia",
+            "sessionsCompleted": "4/5 Dokončené",
+            "weeklyGoal": "Týždenný cieľ",
+            "minutesCompleted": "180/200 minút"
+        }
+    },
+    "trainingPlans": {
+        "title": "Tréningové plány",
+        "coachBuilt": "Programy vytvorené trénerom",
+        "description": "Progresívne trate navrhnuté podľa známych trénerských rámcov (ITF/USTA). Vyberte úroveň a nasledujte týždenný plán.",
+        "beginner": {
+            "duration": "4 týždne",
+            "title": "Programy vytvorené trénerom",
+            "description": "Pevné základy kontaktného bodu a práce nôh",
+            "schedule": {
+                "mon": "1. Po: Tieňové švihy + terče",
+                "wed": "2. St: Cross-court výmeny + Servisné terče",
+                "fri": "3. Pi: Rebríková práca nôh + Podávanie na terče"
+            }
+        },
+        "intermediate": {
+            "duration": "6 týždňov",
+            "title": "Stredne pokročilí",
+            "description": "Konzistencia pod tlakom, prechodová hra a vzory",
+            "schedule": {
+                "mon": "1. Po: Cross-court výmeny 20-loptové sety",
+                "wed": "2. St: Prístup + Volejová progresia",
+                "sat": "3. So: Bodové vzory (Servis + 1, return + 1)"
+            }
+        },
+        "advanced": {
+            "duration": "8 týždňov",
+            "title": "Pokročilí",
+            "description": "Rozvoj zbraní, kondičné bloky a zápasová hra",
+            "schedule": {
+                "mon": "1. Po: Tieňové švihy + terče",
+                "wed": "2. St: Cross-court výmeny + Servisné terče",
+                "fri": "3. Pi: Rebríková práca nôh + Podávanie na terče"
+            }
+        }
+    },
+    "drills": {
+        "title": "Tréningové cvičenia",
+        "searchPlaceholder": "Hľadať cvičenia",
+        "categoryLabel": "Kategória:",
+        "selectCategory": "Vyberte kategóriu",
+        "categories": {
+            "groundstrokes": "Základné údery",
+            "serve": "Podanie",
+            "netplay": "Hra na sieti",
+            "footwork": "Práca nôh",
+            "mental": "Mentálna príprava"
+        },
+        "difficulty": "Obtiažnosť",
+        "difficultyLevels": {
+            "all": "Všetky",
+            "beginner": "Začiatočník",
+            "intermediate": "Stredne pokročilý",
+            "advanced": "Pokročilý"
+        },
+        "noDrillsFound": "Pre tento výber neboli nájdené žiadne cvičenia",
+        "start": "Štart",
+        "min": "min",
+        "drillList": {
+            "crossCourtRally": {
+                "title": "Cross-court výmeny",
+                "description": "Výmeny po diagonále s partnerom, zamerané na hlboké cross-court údery. Budujte konzistenciu a prácu nôh"
+            },
+            "servePractice": {
+                "title": "Tréning podania",
+                "description": "Zameranie sa na techniku a presnosť podania"
+            },
+            "advancedFootwork": {
+                "title": "Pokročilá práca nôh",
+                "description": "Komplexné pohybové vzory a rýchlostný tréning"
+            },
+            "baselineDrill": {
+                "title": "Cvičenie na základnej čiare",
+                "description": "Precvičovanie základných úderov zo základnej čiary"
+            },
+            "volleyTraining": {
+                "title": "Volejový tréning",
+                "description": "Zlepšenie hry na sieti a volejovej techniky"
+            },
+            "mentalToughness": {
+                "title": "Mentálna odolnosť",
+                "description": "Budovanie mentálnej odolnosti a sústredenia"
+            }
+        }
+    },
+    "training": {
+        "todaysTraining": "Dnešný tréning",
+        "dayProgress": "Deň 3/7",
+        "ballHandlingFundamentals": "Základy ovládania lopty",
+        "duration": "15 min",
+        "exercises": "6 cvičení",
+        "startTraining": "Začať tréning",
+        "thisWeek": "Tento týždeň",
+        "stats": {
+            "workouts": "Tréningy",
+            "minutes": "Minúty",
+            "dayStreak": "Denná séria"
+        },
+        "quickTraining": "Rýchly tréning",
+        "quickDrills": {
+            "warmUp": {
+                "title": "5-minútová rozcvička",
+                "description": "Dynamické naťahovanie"
+            },
+            "dynamicStretches": {
+                "title": "Dynamické naťahovanie",
+                "description": "Forma a presnosť"
+            },
+            "skillsChallenge": {
+                "title": "Výzva zručností",
+                "description": "Otestujte svoj pokrok"
+            }
+        },
+        "weekSchedule": {
+            "title": "Plán na tento týždeň",
+            "viewAll": "Zobraziť všetko",
+            "drills": {
+                "ballHandling": "Ovládanie lopty",
+                "shootingDrills": "Strelecké cvičenia",
+                "conditioning": "Kondícia"
+            },
+            "schedule": {
+                "today": "Dnes",
+                "tomorrow": "Zajtra",
+                "friday": "Piatok"
+            },
+            "time": "18:00",
+            "tags": {
+                "scheduled": "Naplánované",
+                "completed": "Dokončené",
+                "upcoming": "Nadchádzajúce"
+            }
+        }
+    },
+    "loadingScreen": {
+        "title": "Tennis Guide",
+        "subtitle": "Váš expertný tréningový spoločník",
+        "loading": "Načítava sa",
+        "messages": {
+            "drillLibrary": "Načítava sa knižnica cvičení...",
+            "preparingSessions": "Pripravujú sa tréningové sedenia...",
+            "settingUpCourt": "Pripravuje sa váš kurt...",
+            "almostReady": "Takmer hotové..."
+        }
+    },
+    "splashScreen": {
+        "skip": "Preskočiť",
+        "start": "Začať",
+        "slides": {
+            "welcome": {
+                "title": "VITAJTE V TENNIS GUIDE",
+                "description": "Ovládnite techniku, nasledujte cvičenia, plánujte sedenia a sledujte pokrok – všetko v jednej aplikácii."
+            },
+            "trainSmarter": {
+                "title": "Trénujte inteligentnejšie, hrajte lepšie",
+                "description": "Ovládnite techniku, nasledujte cvičenia, plánujte sedenia a sledujte pokrok – všetko v jednej aplikácii."
+            },
+            "joinGeneration": {
+                "title": "Pripojte sa k novej generácii hráčov",
+                "description": "Tennis Guide vás spája s tipmi, cvičeniami a sledovaním pokroku, vaša cesta začína tu."
+            }
+        }
+    },
+    "tabs": {
+        "home": "Domov",
+        "drills": "Cvičenia",
+        "programs": "Programy",
+        "training": "Tréning",
+        "profile": "Profil"
+    }
+}

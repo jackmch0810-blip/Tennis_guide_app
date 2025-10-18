@@ -1,0 +1,258 @@
+{
+  "dateSelector": {
+    "days": {
+      "sun": "Sun",
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat"
+    }
+  },
+  "customPicker": {
+    "defaultPlaceholder": "Select an option",
+    "defaultModalTitle": "Select Option",
+    "done": "Done"
+  },
+  "profile": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening",
+      "night": "Good night"
+    },
+    "todaysTraining": "Today's training",
+    "ballHandling": "Ball handling fundamentals",
+    "editProfile": "Edit Profile",
+    "drillsCompleted": "Drills Completed",
+    "achievementCompleted": "Achievement Completed",
+    "sections": {
+      "account": "Account",
+      "training": "Training",
+      "support": "Support"
+    },
+    "accountMenu": {
+      "personalInfo": "Personal information",
+      "emailPreferences": "Email preferences",
+      "privacySecurity": "Privacy & Security",
+      "subscription": "Subscription"
+    },
+    "trainingMenu": {
+      "trainingSchedules": "Training Schedules",
+      "emailPreferences": "Email preferences"
+    },
+    "supportMenu": {
+      "helpCenter": "Help center",
+      "appSettings": "App settings"
+    },
+    "signOut": "Sign out"
+  },
+  "home": {
+    "welcome": "Welcome,",
+    "userName": "John",
+    "readyToTrain": "Ready to train, John?",
+    "makeItCount": "Let's make today count and improve your game",
+    "stats": {
+      "dayStreak": "Day Streak",
+      "completed": "Completed",
+      "today": "Today",
+      "min": "min"
+    },
+    "quickAction": {
+      "title": "Quick Action",
+      "todaysTraining": "Today's Training",
+      "ballHandlingDrills": "Ball handling drills",
+      "browseDrills": "Browse Drills",
+      "exercises": "500+ exercises",
+      "myPrograms": "My Programs",
+      "structuredPlans": "Structured plans"
+    },
+    "recentActivity": {
+      "title": "Recent Activity",
+      "viewAll": "View All",
+      "completedBallHandling": "Completed Ball Handling",
+      "xpEarned": "+50 XP",
+      "newPersonalBest": "New Personal Best",
+      "achievement": "Achievement",
+      "dayStreakAchieved": "5-day streak achieved",
+      "milestone": "Milestone"
+    },
+    "weeklyProgress": {
+      "title": "Weekly Progress",
+      "trainingSessions": "Training Sessions",
+      "sessionsCompleted": "4/5 Completed",
+      "weeklyGoal": "Weekly goal",
+      "minutesCompleted": "180/200 minutes"
+    }
+  },
+  "trainingPlans": {
+    "title": "Training plans",
+    "coachBuilt": "Coach-Built Programs",
+    "description": "Progressive tracks designed around well-known coaching frameworks (ITF/USTA). Choose a level and follow the weekly schedule.",
+    "beginner": {
+      "duration": "4 Weeks",
+      "title": "Coach-Built Programs",
+      "description": "Solid fundamentals contact point and footwork",
+      "schedule": {
+        "mon": "1. Mon: Shadow swings + targets",
+        "wed": "2. Wed: Cross-court rally + Service targets",
+        "fri": "3. Fri: Ladder footwork + Serve targets"
+      }
+    },
+    "intermediate": {
+      "duration": "6 Weeks",
+      "title": "Intermediate",
+      "description": "Consistency under pace, transition game, and patterns",
+      "schedule": {
+        "mon": "1. Mon: Cross-court rally 20-ball sets",
+        "wed": "2. Wed: Approach + Volley progression",
+        "sat": "3. Sat: Points patterns(Serve + 1, return + 1)"
+      }
+    },
+    "advanced": {
+      "duration": "8 Weeks",
+      "title": "Advanced",
+      "description": "Weapon development, fitness blocks and match play",
+      "schedule": {
+        "mon": "1. Mon: Shadow swings + targets",
+        "wed": "2. Wed: Cross-court rally + Service targets",
+        "fri": "3. Fri: Ladder footwork + Serve targets"
+      }
+    }
+  },
+  "drills": {
+    "title": "Training Drills",
+    "searchPlaceholder": "Search drills",
+    "categoryLabel": "Category:",
+    "selectCategory": "Select a category",
+    "categories": {
+      "groundstrokes": "Groundstrokes",
+      "serve": "Serve",
+      "netplay": "Net play",
+      "footwork": "Footwork",
+      "mental": "Mental"
+    },
+    "difficulty": "Difficulty",
+    "difficultyLevels": {
+      "all": "All",
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "noDrillsFound": "No drills found for this selection",
+    "start": "Start",
+    "min": "min",
+    "drillList": {
+      "crossCourtRally": {
+        "title": "Cross-court rally",
+        "description": "Rally diagonally with a partner, aiming deep cross-court. Build consistency and footwork"
+      },
+      "servePractice": {
+        "title": "Serve practice",
+        "description": "Focus on serve technique and accuracy"
+      },
+      "advancedFootwork": {
+        "title": "Advanced footwork",
+        "description": "Complex movement patterns and speed training"
+      },
+      "baselineDrill": {
+        "title": "Baseline drill",
+        "description": "Practice groundstrokes from the baseline"
+      },
+      "volleyTraining": {
+        "title": "Volley training",
+        "description": "Improve net play and volley technique"
+      },
+      "mentalToughness": {
+        "title": "Mental toughness",
+        "description": "Build mental resilience and focus"
+      }
+    }
+  },
+  "training": {
+    "todaysTraining": "Today's training",
+    "dayProgress": "Day 3/7",
+    "ballHandlingFundamentals": "Ball handling fundamentals",
+    "duration": "15 min",
+    "exercises": "6 exercises",
+    "startTraining": "Start Training",
+    "thisWeek": "This week",
+    "stats": {
+      "workouts": "Workouts",
+      "minutes": "Minutes",
+      "dayStreak": "Day Streak"
+    },
+    "quickTraining": "Quick Training",
+    "quickDrills": {
+      "warmUp": {
+        "title": "5-Minutes warm-up",
+        "description": "Dynamic stretches"
+      },
+      "dynamicStretches": {
+        "title": "Dynamic stretches",
+        "description": "Form & accuracy"
+      },
+      "skillsChallenge": {
+        "title": "Skills challenge",
+        "description": "Test your progress"
+      }
+    },
+    "weekSchedule": {
+      "title": "This week's schedule",
+      "viewAll": "View All",
+      "drills": {
+        "ballHandling": "Ball Handling",
+        "shootingDrills": "Shooting drills",
+        "conditioning": "Conditioning"
+      },
+      "schedule": {
+        "today": "Today",
+        "tomorrow": "Tomorrow",
+        "friday": "Friday"
+      },
+      "time": "6:00 PM",
+      "tags": {
+        "scheduled": "Scheduled",
+        "completed": "Completed",
+        "upcoming": "Upcoming"
+      }
+    }
+  },
+  "loadingScreen": {
+    "title": "Tennis Guide",
+    "subtitle": "Your expert training companion",
+    "loading": "Loading",
+    "messages": {
+      "drillLibrary": "Loading drill library...",
+      "preparingSessions": "Preparing training sessions...",
+      "settingUpCourt": "Setting up your court...",
+      "almostReady": "Almost ready..."
+    }
+  },
+  "tabs": {
+    "home": "Home",
+    "drills": "Drills",
+    "programs": "Programs",
+    "training": "Training",
+    "profile": "Profile"
+  },
+  "splashScreen": {
+    "skip": "Skip",
+    "start": "Start",
+    "slides": {
+      "welcome": {
+        "title": "WELCOME TO TENNIS GUIDE",
+        "description": "Master technique, follow drills, schedule sessions, and track progress – all in one app."
+      },
+      "trainSmarter": {
+        "title": "Train smarter, play better",
+        "description": "Master technique, follow drills, schedule sessions, and track progress – all in one app."
+      },
+      "joinGeneration": {
+        "title": "Join the new generation of players",
+        "description": "Tennis Guide connects you with tips, drills, and progress tracking, your journey starts here."
+      }
+    }
+  }
+}

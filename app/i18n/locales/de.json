@@ -1,0 +1,258 @@
+{
+    "dateSelector": {
+        "days": {
+            "sun": "So",
+            "mon": "Mo",
+            "tue": "Di",
+            "wed": "Mi",
+            "thu": "Do",
+            "fri": "Fr",
+            "sat": "Sa"
+        }
+    },
+    "customPicker": {
+        "defaultPlaceholder": "Option auswählen",
+        "defaultModalTitle": "Option auswählen",
+        "done": "Fertig"
+    },
+    "profile": {
+        "greeting": {
+            "morning": "Guten Morgen",
+            "afternoon": "Guten Tag",
+            "evening": "Guten Abend",
+            "night": "Gute Nacht"
+        },
+        "todaysTraining": "Heutiges Training",
+        "ballHandling": "Grundlagen der Ballkontrolle",
+        "editProfile": "Profil bearbeiten",
+        "drillsCompleted": "Übungen abgeschlossen",
+        "achievementCompleted": "Erfolge abgeschlossen",
+        "sections": {
+            "account": "Konto",
+            "training": "Training",
+            "support": "Support"
+        },
+        "accountMenu": {
+            "personalInfo": "Persönliche Informationen",
+            "emailPreferences": "E-Mail-Einstellungen",
+            "privacySecurity": "Datenschutz & Sicherheit",
+            "subscription": "Abonnement"
+        },
+        "trainingMenu": {
+            "trainingSchedules": "Trainingspläne",
+            "emailPreferences": "E-Mail-Einstellungen"
+        },
+        "supportMenu": {
+            "helpCenter": "Hilfecenter",
+            "appSettings": "App-Einstellungen"
+        },
+        "signOut": "Abmelden"
+    },
+    "home": {
+        "welcome": "Willkommen,",
+        "userName": "John",
+        "readyToTrain": "Bereit zum Trainieren, John?",
+        "makeItCount": "Lass uns heute zählen und dein Spiel verbessern",
+        "stats": {
+            "dayStreak": "Tage-Serie",
+            "completed": "Abgeschlossen",
+            "today": "Heute",
+            "min": "Min"
+        },
+        "quickAction": {
+            "title": "Schnellaktion",
+            "todaysTraining": "Heutiges Training",
+            "ballHandlingDrills": "Ballkontrollübungen",
+            "browseDrills": "Übungen durchsuchen",
+            "exercises": "500+ Übungen",
+            "myPrograms": "Meine Programme",
+            "structuredPlans": "Strukturierte Pläne"
+        },
+        "recentActivity": {
+            "title": "Letzte Aktivität",
+            "viewAll": "Alle anzeigen",
+            "completedBallHandling": "Ballkontrolle abgeschlossen",
+            "xpEarned": "+50 XP",
+            "newPersonalBest": "Neue persönliche Bestleistung",
+            "achievement": "Erfolg",
+            "dayStreakAchieved": "5-Tage-Serie erreicht",
+            "milestone": "Meilenstein"
+        },
+        "weeklyProgress": {
+            "title": "Wöchentlicher Fortschritt",
+            "trainingSessions": "Trainingseinheiten",
+            "sessionsCompleted": "4/5 Abgeschlossen",
+            "weeklyGoal": "Wochenziel",
+            "minutesCompleted": "180/200 Minuten"
+        }
+    },
+    "trainingPlans": {
+        "title": "Trainingspläne",
+        "coachBuilt": "Trainer-Programme",
+        "description": "Progressive Trainingspfade basierend auf bekannten Coaching-Frameworks (ITF/USTA). Wähle ein Level und folge dem Wochenplan.",
+        "beginner": {
+            "duration": "4 Wochen",
+            "title": "Trainer-Programme",
+            "description": "Solide Grundlagen Kontaktpunkt und Beinarbeit",
+            "schedule": {
+                "mon": "1. Mo: Schattenswings + Ziele",
+                "wed": "2. Mi: Cross-Court-Rally + Service-Ziele",
+                "fri": "3. Fr: Leiter-Beinarbeit + Aufschlag-Ziele"
+            }
+        },
+        "intermediate": {
+            "duration": "6 Wochen",
+            "title": "Mittelstufe",
+            "description": "Konstanz unter Tempo, Übergangsspiel und Muster",
+            "schedule": {
+                "mon": "1. Mo: Cross-Court-Rally 20-Ball-Sätze",
+                "wed": "2. Mi: Annäherung + Volley-Progression",
+                "sat": "3. Sa: Punktemuster (Aufschlag + 1, Return + 1)"
+            }
+        },
+        "advanced": {
+            "duration": "8 Wochen",
+            "title": "Fortgeschritten",
+            "description": "Waffentraining, Fitnessblöcke und Matchplay",
+            "schedule": {
+                "mon": "1. Mo: Schattenswings + Ziele",
+                "wed": "2. Mi: Cross-Court-Rally + Service-Ziele",
+                "fri": "3. Fr: Leiter-Beinarbeit + Aufschlag-Ziele"
+            }
+        }
+    },
+    "drills": {
+        "title": "Trainingsübungen",
+        "searchPlaceholder": "Übungen suchen",
+        "categoryLabel": "Kategorie:",
+        "selectCategory": "Kategorie auswählen",
+        "categories": {
+            "groundstrokes": "Grundschläge",
+            "serve": "Aufschlag",
+            "netplay": "Netzspiel",
+            "footwork": "Beinarbeit",
+            "mental": "Mental"
+        },
+        "difficulty": "Schwierigkeit",
+        "difficultyLevels": {
+            "all": "Alle",
+            "beginner": "Anfänger",
+            "intermediate": "Mittelstufe",
+            "advanced": "Fortgeschritten"
+        },
+        "noDrillsFound": "Keine Übungen für diese Auswahl gefunden",
+        "start": "Starten",
+        "min": "Min",
+        "drillList": {
+            "crossCourtRally": {
+                "title": "Cross-Court-Rally",
+                "description": "Rally diagonal mit Partner, ziele tief cross-court. Baue Konstanz und Beinarbeit auf"
+            },
+            "servePractice": {
+                "title": "Aufschlag-Übung",
+                "description": "Fokus auf Aufschlagtechnik und Genauigkeit"
+            },
+            "advancedFootwork": {
+                "title": "Fortgeschrittene Beinarbeit",
+                "description": "Komplexe Bewegungsmuster und Geschwindigkeitstraining"
+            },
+            "baselineDrill": {
+                "title": "Grundlinien-Übung",
+                "description": "Grundschläge von der Grundlinie üben"
+            },
+            "volleyTraining": {
+                "title": "Volley-Training",
+                "description": "Verbessere Netzspiel und Volley-Technik"
+            },
+            "mentalToughness": {
+                "title": "Mentale Stärke",
+                "description": "Baue mentale Widerstandsfähigkeit und Fokus auf"
+            }
+        }
+    },
+    "training": {
+        "todaysTraining": "Heutiges Training",
+        "dayProgress": "Tag 3/7",
+        "ballHandlingFundamentals": "Grundlagen der Ballkontrolle",
+        "duration": "15 Min",
+        "exercises": "6 Übungen",
+        "startTraining": "Training starten",
+        "thisWeek": "Diese Woche",
+        "stats": {
+            "workouts": "Trainings",
+            "minutes": "Minuten",
+            "dayStreak": "Tage-Serie"
+        },
+        "quickTraining": "Schnelltraining",
+        "quickDrills": {
+            "warmUp": {
+                "title": "5-Minuten Aufwärmen",
+                "description": "Dynamisches Dehnen"
+            },
+            "dynamicStretches": {
+                "title": "Dynamisches Dehnen",
+                "description": "Form & Genauigkeit"
+            },
+            "skillsChallenge": {
+                "title": "Fähigkeiten-Herausforderung",
+                "description": "Teste deinen Fortschritt"
+            }
+        },
+        "weekSchedule": {
+            "title": "Wochenplan",
+            "viewAll": "Alle anzeigen",
+            "drills": {
+                "ballHandling": "Ballkontrolle",
+                "shootingDrills": "Schussübungen",
+                "conditioning": "Konditionierung"
+            },
+            "schedule": {
+                "today": "Heute",
+                "tomorrow": "Morgen",
+                "friday": "Freitag"
+            },
+            "time": "18:00 Uhr",
+            "tags": {
+                "scheduled": "Geplant",
+                "completed": "Abgeschlossen",
+                "upcoming": "Anstehend"
+            }
+        }
+    },
+    "loadingScreen": {
+        "title": "Tennis Guide",
+        "subtitle": "Dein Experten-Trainingsbegleiter",
+        "loading": "Lädt",
+        "messages": {
+            "drillLibrary": "Lade Übungsbibliothek...",
+            "preparingSessions": "Bereite Trainingseinheiten vor...",
+            "settingUpCourt": "Richte deinen Platz ein...",
+            "almostReady": "Fast fertig..."
+        }
+    },
+    "splashScreen": {
+        "skip": "Überspringen",
+        "start": "Starten",
+        "slides": {
+            "welcome": {
+                "title": "WILLKOMMEN BEI TENNIS GUIDE",
+                "description": "Meistere Technik, folge Übungen, plane Sessions und verfolge Fortschritt – alles in einer App."
+            },
+            "trainSmarter": {
+                "title": "Trainiere intelligenter, spiele besser",
+                "description": "Meistere Technik, folge Übungen, plane Sessions und verfolge Fortschritt – alles in einer App."
+            },
+            "joinGeneration": {
+                "title": "Tritt der neuen Generation von Spielern bei",
+                "description": "Tennis Guide verbindet dich mit Tipps, Übungen und Fortschrittsverfolgung, deine Reise beginnt hier."
+            }
+        }
+    },
+    "tabs": {
+        "home": "Startseite",
+        "drills": "Übungen",
+        "programs": "Programme",
+        "training": "Training",
+        "profile": "Profil"
+    }
+}
